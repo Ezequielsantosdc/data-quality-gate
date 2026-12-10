@@ -1,0 +1,4 @@
+shipment_id,status,freight_cost
+S1,delivered,120.50
+S2,in_transit,98.00
+S3,delayed,145.20
